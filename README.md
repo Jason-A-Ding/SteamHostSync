@@ -38,95 +38,95 @@ win + R 后执行 `shell:startup`
 
 ```
 #github Start
-140.82.112.26			alive.github.com
-140.82.112.26			live.github.com
-185.199.108.215			github.githubassets.com
-140.82.113.21			central.github.com
-185.199.110.133			desktop.githubusercontent.com
+140.82.113.25			alive.github.com
+140.82.112.25			live.github.com
+185.199.111.215			github.githubassets.com
+140.82.112.22			central.github.com
+185.199.111.133			desktop.githubusercontent.com
 ####			assets-cdn.github.com
-185.199.109.133			camo.githubusercontent.com
-185.199.110.133			github.map.fastly.net
-151.101.65.194			github.global.ssl.fastly.net
-140.82.113.4			gist.github.com
-185.199.109.153			github.io
-140.82.114.3			github.com
+185.199.108.133			camo.githubusercontent.com
+185.199.111.133			github.map.fastly.net
+151.101.1.194			github.global.ssl.fastly.net
+140.82.114.4			gist.github.com
+185.199.108.153			github.io
+140.82.114.4			github.com
 185.199.109.105			github.blog
-140.82.112.5			api.github.com
-185.199.110.133			raw.githubusercontent.com
-185.199.108.133			user-images.githubusercontent.com
-185.199.111.133			favicons.githubusercontent.com
+140.82.113.5			api.github.com
+185.199.111.133			raw.githubusercontent.com
+185.199.111.133			user-images.githubusercontent.com
+185.199.109.133			favicons.githubusercontent.com
 185.199.110.133			avatars5.githubusercontent.com
-185.199.111.133			avatars4.githubusercontent.com
-185.199.110.133			avatars3.githubusercontent.com
-185.199.108.133			avatars2.githubusercontent.com
-185.199.108.133			avatars1.githubusercontent.com
+185.199.110.133			avatars4.githubusercontent.com
+185.199.111.133			avatars3.githubusercontent.com
+185.199.109.133			avatars2.githubusercontent.com
+185.199.110.133			avatars1.githubusercontent.com
 185.199.108.133			avatars0.githubusercontent.com
-185.199.111.133			avatars.githubusercontent.com
-140.82.112.10			codeload.github.com
-16.15.252.182			github-cloud.s3.amazonaws.com
-52.217.233.226			github-com.s3.amazonaws.com
-16.15.236.244			github-production-release-asset-2e65be.s3.amazonaws.com
-16.15.236.85			github-production-user-asset-6210df.s3.amazonaws.com
-52.217.135.10			github-production-repository-file-5c1aeb.s3.amazonaws.com
-185.199.109.153			githubstatus.com
-140.82.114.18			github.community
+185.199.110.133			avatars.githubusercontent.com
+140.82.114.9			codeload.github.com
+52.216.250.224			github-cloud.s3.amazonaws.com
+52.217.141.202			github-com.s3.amazonaws.com
+16.15.254.244			github-production-release-asset-2e65be.s3.amazonaws.com
+16.15.183.217			github-production-user-asset-6210df.s3.amazonaws.com
+16.15.236.18			github-production-repository-file-5c1aeb.s3.amazonaws.com
+185.199.108.153			githubstatus.com
+140.82.113.18			github.community
 52.224.38.193			github.dev
-185.199.110.133			media.githubusercontent.com
-23.54.42.115			store.steampowered.com
+185.199.109.133			media.githubusercontent.com
+23.213.46.120			store.steampowered.com
 #github End
-# Last Update Time : 2026-12-15 17:05:52 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #steam Start
-23.54.40.202			steamcommunity.com
-23.54.40.202			www.steamcommunity.com
-23.54.42.115			store.steampowered.com
-23.200.156.76			api.steampowered.com
-23.60.28.155			help.steampowered.com
-23.33.85.203			store.akamai.steamstatic.com
-23.54.76.41			steamcdn-a.akamaihd.net
-23.33.85.207			cdn.akamai.steamstatic.com
-23.54.40.202			steam-chat.com
-23.33.85.217			community.akamai.steamstatic.com
+23.213.44.218			steamcommunity.com
+23.213.44.218			www.steamcommunity.com
+23.213.46.120			store.steampowered.com
+23.219.160.167			api.steampowered.com
+23.60.61.18			help.steampowered.com
+23.45.119.185			store.akamai.steamstatic.com
+104.71.143.204			steamcdn-a.akamaihd.net
+23.45.119.186			cdn.akamai.steamstatic.com
+23.213.44.218			steam-chat.com
+23.45.119.169			community.akamai.steamstatic.com
 #steam End
-# Last Update Time : 2026-12-15 17:05:52 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #Ubisoft_download Start
-23.62.11.60			static3.cdn.Ubi.com
-2.16.233.240			static2.cdn.Ubi.com
-95.100.175.67			static1.cdn.Ubi.com
+23.197.221.88			static3.cdn.Ubi.com
+23.197.221.229			static2.cdn.Ubi.com
+184.26.161.66			static1.cdn.Ubi.com
 #Ubisoft_download End
-# Last Update Time : 2026-12-15 17:05:52 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #docker Start
 23.185.0.4			docker.com
-172.64.144.69			hub.docker.com
-3.170.185.69			docs.docker.com
+104.18.43.187			hub.docker.com
+108.156.245.124			docs.docker.com
 172.64.146.135			login.docker.com
-54.236.130.140			registry.hub.docker.com
-34.236.130.225			docker.io
-3.230.226.18			registry-1.docker.io
-3.208.251.245			index.docker.io
+54.209.97.71			registry.hub.docker.com
+54.86.59.225			docker.io
+54.236.130.140			registry-1.docker.io
+32.202.70.18			index.docker.io
 #docker End
-# Last Update Time : 2026-12-15 17:05:52 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #gog galaxy Start
-151.101.65.241			auth.gog.com
+151.101.193.241			auth.gog.com
 151.101.1.241			www.gogalaxy.com
-151.101.193.241			remote-config.gog.com
-151.101.129.241			insights-collector.gog.com
+151.101.1.241			remote-config.gog.com
+151.101.1.241			insights-collector.gog.com
 151.101.1.241			gameplay.gog.com
-151.101.65.241			gamesdb.gog.com
-151.101.65.241			external-accounts.gog.com
-151.101.65.241			www.gog.com
+151.101.1.241			gamesdb.gog.com
+151.101.193.241			external-accounts.gog.com
+151.101.1.241			www.gog.com
 #gog galaxy End
-# Last Update Time : 2026-12-15 17:05:53 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #huggingface Start
-3.170.185.33			huggingface.co
-3.170.185.33			www.huggingface.co
+52.84.217.88			huggingface.co
+52.84.217.69			www.huggingface.co
 205.251.192.137			cdn-lfs.huggingface.co
 #huggingface End
-# Last Update Time : 2026-12-15 17:05:53 
+# Last Update Time : 2026-12-16 13:22:33 
 
 #Github: https://github.com/Clov614/SteamHostSync
 
